@@ -1,0 +1,25 @@
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\bin\Debug\Smart Library.exe.config
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\bin\Debug\Smart Library.exe
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\bin\Debug\Smart Library.pdb
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\bin\Debug\aa\Smart Library.resources.dll
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\bin\Debug\Bunifu_UI_v1.52.dll
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.frmBooks.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.frmCategory.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.frmLogin.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.frmMain.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.frmMembers.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.frmShelfs.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.frmUsers.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.payBook.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.returnBook.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.viewBook.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.viewMember.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.Properties.Resources.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.frmShelfs.aa.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart Library.csproj.GenerateResource.Cache
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\aa\Smart Library.resources.dll
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart Library.exe
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart Library.pdb
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart Library.csprojResolveAssemblyReference.cache
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.frmBorrows.resources
+C:\Users\R_M84\documents\visual studio 2013\Projects\Smart Library\Smart Library\obj\Debug\Smart_Library.PLL.Reports.frmReportBooks.resources

@@ -1,0 +1,245 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C7B7837A-4755-4F6B-8A47-0A677F89BE27}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Smart_Library</RootNamespace>
+    <AssemblyName>Smart Library</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Bunifu_UI_v1.52">
+      <HintPath>M:\مستوى ثالث\ترم اول\برمجة مرئية\Bunifu_UI_v1.52.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.Common, Version=11.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=11.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BLL\UserClass.cs" />
+    <Compile Include="DAL\Data_Access_Layer.cs" />
+    <Compile Include="PLL\frmBooks.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\frmBooks.Designer.cs">
+      <DependentUpon>frmBooks.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\frmBorrows.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\frmBorrows.Designer.cs">
+      <DependentUpon>frmBorrows.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\frmCategory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\frmCategory.Designer.cs">
+      <DependentUpon>frmCategory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\frmMembers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\frmMembers.Designer.cs">
+      <DependentUpon>frmMembers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\frmPropietyUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\frmPropietyUsers.Designer.cs">
+      <DependentUpon>frmPropietyUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\frmShelfs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\frmShelfs.Designer.cs">
+      <DependentUpon>frmShelfs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\frmUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\frmUsers.Designer.cs">
+      <DependentUpon>frmUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\payBook.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\payBook.Designer.cs">
+      <DependentUpon>payBook.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\Reports\CrystalReportBook.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReportBook.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PLL\Reports\frmReportBooks.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\Reports\frmReportBooks.Designer.cs">
+      <DependentUpon>frmReportBooks.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\returnBook.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\returnBook.Designer.cs">
+      <DependentUpon>returnBook.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\viewBook.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\viewBook.Designer.cs">
+      <DependentUpon>viewBook.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PLL\viewMember.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PLL\viewMember.Designer.cs">
+      <DependentUpon>viewMember.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="PLL\frmBorrows.resx">
+      <DependentUpon>frmBorrows.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\frmBooks.resx">
+      <DependentUpon>frmBooks.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\frmCategory.resx">
+      <DependentUpon>frmCategory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\frmMembers.resx">
+      <DependentUpon>frmMembers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\frmShelfs.aa.resx">
+      <DependentUpon>frmShelfs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\frmShelfs.resx">
+      <DependentUpon>frmShelfs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\frmUsers.resx">
+      <DependentUpon>frmUsers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\payBook.resx">
+      <DependentUpon>payBook.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\Reports\CrystalReportBook.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReportBook.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\Reports\frmReportBooks.resx">
+      <DependentUpon>frmReportBooks.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\returnBook.resx">
+      <DependentUpon>returnBook.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\viewBook.resx">
+      <DependentUpon>viewBook.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PLL\viewMember.resx">
+      <DependentUpon>viewMember.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2026-03-15 110046.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add_64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh_52px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
